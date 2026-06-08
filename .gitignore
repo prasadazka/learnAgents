@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.langgraph_api/
+*.sqlite
+
+# Local Claude Code settings (machine-specific)
+.claude/
+
+# Run artefacts
+*.log
+

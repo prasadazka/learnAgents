@@ -1,0 +1,19 @@
+# Core LangChain stack (Phase 0+)
+langchain>=1.0
+langgraph
+langsmith
+
+# Model providers — keep both, pick per example
+langchain-openai
+langchain-anthropic
+
+# Phase 0 utilities
+python-dotenv
+pydantic
+
+# Phase 4 — local checkpointing for LangGraph persistence
+langgraph-checkpoint-sqlite
+
+# Phase 5 — RAG (loaders, splitters, in-memory vector store)
+langchain-community
+langchain-text-splitters
